@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.U1NBumLPzCH8pOUH3aRAgAHaHa%3Fpid%3DApi&f=1&ipt=c2fadddafc797bcc93f85d11e32654fe19e60dc907d277d59a797d02edd45004&ipo=images" type="image/x-icon">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="music-player">
+        <div class="songinfo">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.S7pGD3ANFwiVOyv2UIlTcAHaE8%3Fpid%3DApi&f=1&ipt=e44a9f1b3cb6fd1909262954a3217810105b00ffab1a9ce6cb8ecba62aada9ee&ipo=images" class="cover" alt="">
+            <h3 class="title">Song title</h3>
+            <p class="artist">Artist Name</p>
+        </div>
+        <div class="progress-area">
+            <span class="current-time">0:00</span>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <span class="duration">3:45</span>
+        </div>
+        <div class="controls">
+            <button class="prevbtn"><i class="ri-skip-back-line"></i></button>
+            <button class="plybtn"><i class="ri-play-circle-line"></i></button>
+            <button class="nxtbtn"><i class="ri-skip-forward-line"></i></button>
+        </div>
+        <div class="volume-controls">
+            <span class="volume-icon">🔉</span>
+            <input type="range" class="volume-slider">
+        </div>
+        <audio class="audio-player"></audio>
+         
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
